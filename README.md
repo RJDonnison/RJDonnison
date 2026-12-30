@@ -13,7 +13,7 @@
 
 ###
 
-I'm a third year software engineering student studying at the University of Canterbury in **New Zealand**.
+I'm a fourth year software engineering student studying at the University of Canterbury in **New Zealand**.
 
 ###
 
